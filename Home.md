@@ -1,6 +1,6 @@
 ## Welcome to the SwiftDevelopersMX wiki!
 
-# Quiero hablar en Eventloop y no morir en el intento
+# Quiero hablar en SwiftDevelopersMX y no morir en el intento
 
 ### Nuestro Proceso
 No es tanto un proceso como un experimento; buscamos implementar y ejecutar una metodología sencilla y transparente para encontrar y refinar las charlas que nos interesa mostrar a la comunidad.
